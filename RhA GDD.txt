@@ -1,0 +1,161 @@
+REINFORCEMENTS HAVE ARRIVED GAME DESIGN DOCUMENT
+
+Heroes of might and magic benzeri bir roguelite oyunu, sadece combat ve base screen üzerinde genelde event kararları ve combatları
+yöneterek ilerlenen ve hem genel ilerleyiş hem combat turn based olacak.
+
+Amaç: 100 turn dayanabilmek
+
+İlerleyiş: Her turn 3 senaryodan 1'i gerçekleşir
+
+         1- Combat
+         2- Event
+         3- Shop
+
+                                                             İÇERİK
+
+
+Factions: Toplamda 3 adet factions var
+
+         1- Humans-Castlelike
+
+         Olası Buildler:
+
+         i- Kale savunmasını güçlendirme (kalenin duvarlarını ya da kaleiçi otomatik okçuları güçlendirme)
+         ii- Tactics-Moral güçlendirme 
+         iii- Farm-Diploması-Finans
+
+         2- Daha belli değil (summon ağırlıklı olabilir)
+
+         3- Daha belli değil (curse ağırlıklı olabilir)
+
+
+Binalar:
+  
+         - Her faction için 50 farklı bina
+
+         - 10 tanesi her faction için ortak olabilir
+
+         - 5 tanesi utility olarak her faction için ortak olabilir
+
+
+Artifacts ya da Relics:
+
+         - Toplamda 100 adet
+
+         - 2'li, 3'lü ve 4'lü setler olabilir
+
+         - Her item birden fazla sete ait olabilir
+
+         - Bulunan her artifact relic kullanılabilir, herolar&generaller artifactleri bir inventory üzerinden taşımaktansa kale için-
+
+         de sergilenecek. Örnek olarak 2 adet bot artifactin ikisinin de özellikleri combatlarda kullanılabilir. 3 adet bot ile bir 
+
+         set de tamamlanabilir.
+
+
+Events:
+
+         - Toplamda 150 farklı event olmalı
+
+         - Turn 1-33 arası gelebilecek 50 farklı event
+
+         - Turn 33-66 arası gelebilecek 50 farklı event
+
+         - Turn 66-100 arası gelebilecek 50 farklı event
+
+         - Eventlerin bir çoğu birbirleriyle benzer. Örneğin bazılarında kırmızı bazılarında siyah mage ile karşılaşılıyor
+
+         - Orjinal event sayısı dahaz az olacaktır ama eventler oyunun asıl mekaniklerinden birisi olacağı için ne kadar çok olursa 
+ 
+         o kadar iyi.
+
+
+Üniteler/Birimler:
+
+         - Her faction için başlangıç olarak 10 adet unique ve 10 adet ortak ünite
+
+         - Düşman olarak 30 farklı ünite
+
+             i- 10 adet elite
+ 
+             ii- 5 farklı boss
+
+             iii- 1 big boss
+
+         - Toplamda 86 adet ünite var (çok fazla ?)
+
+
+
+Ünite Statları:
+
+         - Heroes ile birebir aynı olmasın. Attack statına gerek yok sadece damage olabilir. Damage, Resistance (büyü ve physical 
+
+         olarak ayrı), HP, Speed ve Range yeterli gibi, bunun dışında custom ve unique özellikler gerekiyor (uçma, ışınlanma,
+
+         unlimited retaliation, double strike gibi).
+
+
+Combat Dinamiği:
+
+         - Turn based ama homm3 gibi değil homm4 dinamiğinde yani önce birisi vursun sonra diğeri karşılık versin gibi değil, aynı
+
+         anda iki taraf da birbirlerine vuracak.
+
+         - Combatlar genelde kale savunması şeklinde oluyor ama istenildiği takdirde düşmana doğrudan saldırılabilir.
+
+
+Shop:
+
+         - Kale kuşatma altında değilse (?) event olarak bir satıcı kaleye yaklaşabilir. 
+
+         - Satıcıdan:
+
+              i- Satıcı tier relicler
+
+              ii- Kiralık ya da kalıcı üniteler
+
+              iii- Resourse takaslayabilme
+
+
+Generaller: 
+
+   
+          - Her faction için 10'ar adet. Doğrudan savaş alanında bulunacaklar. Kendilerine ait büyü, buff, aura özellikleri olacak.
+
+          - Herolar level atlayabilir, daha belli değil.
+
+          - Herolar base oyunda yer almayıp expension'larda da oyuna eklenebilir.
+
+
+Combolar:
+
+
+          - Artifactler + Birimlerin Özellikleri + Binalar + Büyüler birbirleriyle senkron oluşturup mega combolar oluşturabilecek.
+
+          - Ne gibi büyük combolar olabilir ?
+
+              i- Massive slow
+
+              ii- Massive stun
+
+              iii- Ultra defansif kale
+
+              iv- Çok fazla para ile çok sayıda birim
+
+
+Resources:
+
+
+         - Taş, Altın, Gümüş ve bunlara ek olabilecek
+
+         - Ateş tarzı: Kükürt, Obsidiyen, Kömür/antrasit, Yakut
+
+         - Su: Civa, Su, İnci, Safir
+
+         - Toprak: Demir, Bakır, Kil, Zümrüt
+
+         - Hava: Kehribar, Tuz kristali, Elmas
+
+         - Element harici: Kurşun, Kalay, Çinko
+
+
